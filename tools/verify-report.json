@@ -1,0 +1,260 @@
+{
+  "zh": {
+    "main": {
+      "title": "点铅成金",
+      "latin": []
+    },
+    "opus": {
+      "title": "点铅成金",
+      "latin": []
+    },
+    "menu": {
+      "title": "点铅成金",
+      "latin": []
+    },
+    "dream": {
+      "title": "点铅成金",
+      "latin": []
+    },
+    "rebirth": {
+      "title": "点铅成金",
+      "latin": []
+    },
+    "win": {
+      "title": "点铅成金",
+      "latin": []
+    },
+    "title": "点铅成金",
+    "books": [
+      [
+        "《朱庇特之书》",
+        true
+      ],
+      [
+        "《翡翠石板》",
+        true
+      ],
+      [
+        "《马尔斯之书》",
+        true
+      ],
+      [
+        "《哲学家玫瑰园》",
+        true
+      ],
+      [
+        "《哲学家集会》",
+        true
+      ],
+      [
+        "《黑化之作》",
+        true
+      ]
+    ],
+    "pseudo": [
+      "\"目标\""
+    ],
+    "goalBadge": "\"目标\"",
+    "allLatin": []
+  },
+  "toggle": {
+    "lang": "en",
+    "cjkCount": 0,
+    "cjkStrings": [],
+    "title": "Lead to Gold",
+    "roundTrip": "zh"
+  },
+  "en": {
+    "title": "Lead to Gold",
+    "cjkCount": 0,
+    "mainNormalizedEqual": false,
+    "menuNormalizedEqual": true,
+    "titleEqualsOriginal": true,
+    "books": [
+      [
+        "Liber Jovis",
+        true
+      ],
+      [
+        "Tabula Smaragdina",
+        true
+      ],
+      [
+        "Liber Martis",
+        true
+      ],
+      [
+        "Rosarium Philosophorum",
+        true
+      ],
+      [
+        "Turba Philosophorum",
+        true
+      ],
+      [
+        "Opus Nigrum",
+        true
+      ]
+    ],
+    "goalBadgeEqualsOriginal": true,
+    "enGoalBadge": "\"goal\"",
+    "origGoalBadge": "\"goal\"",
+    "mainDiff": {
+      "onlyLocalized": [],
+      "onlyOriginal": [
+        "Fervor ×# · #s"
+      ]
+    },
+    "menuDiff": {
+      "onlyLocalized": [],
+      "onlyOriginal": []
+    }
+  },
+  "fresh": {
+    "title": "点铅成金",
+    "filmImg": 0,
+    "filmTitle": "点铅成金",
+    "hasBegin": "启程",
+    "filmSkip": "跳过 ›",
+    "filmImgAfterBegin": 1,
+    "filmLine": "佛罗伦萨，1503年。我的师父命悬一线。"
+  },
+  "freshEn": {
+    "filmTitle": "Lead to Gold",
+    "filmSkip": "Skip ›"
+  },
+  "fileExport": {
+    "filename": "lead-to-gold-save-2026-12-26.txt",
+    "valid": true
+  },
+  "importPage": {
+    "status": "导入成功！已写入残局存档并设为简体中文。",
+    "lang": "zh",
+    "saved": true,
+    "marker": "keep-me",
+    "backup": true,
+    "gameTitle": "点铅成金",
+    "hasChineseGoal": true
+  },
+  "errors": [],
+  "missingLocalized": [
+    "404 /art/appr-boiler.jpg",
+    "404 /art/appr-boiler.png",
+    "404 /art/appr-boiler.webp",
+    "404 /art/appr-digger.jpg",
+    "404 /art/appr-digger.png",
+    "404 /art/appr-digger.webp",
+    "404 /art/appr-gatherer.jpg",
+    "404 /art/appr-gatherer.png",
+    "404 /art/appr-gatherer.webp",
+    "404 /art/appr-stoker.jpg",
+    "404 /art/appr-stoker.png",
+    "404 /art/appr-stoker.webp",
+    "404 /art/background.jpg",
+    "404 /art/background.png",
+    "404 /art/background.webp",
+    "404 /art/book-astrolabe.jpg",
+    "404 /art/book-astrolabe.png",
+    "404 /art/book-astrolabe.webp",
+    "404 /art/book-lens.jpg",
+    "404 /art/book-lens.png",
+    "404 /art/book-lens.webp",
+    "404 /art/book-liberJovis.jpg",
+    "404 /art/book-liberJovis.png",
+    "404 /art/book-liberJovis.webp",
+    "404 /art/book-liberMartis.jpg",
+    "404 /art/book-liberMartis.png",
+    "404 /art/book-liberMartis.webp",
+    "404 /art/book-opusNigrum.jpg",
+    "404 /art/book-opusNigrum.png",
+    "404 /art/book-opusNigrum.webp",
+    "404 /art/book-rosarium.jpg",
+    "404 /art/book-rosarium.png",
+    "404 /art/book-rosarium.webp",
+    "404 /art/book-tabula.jpg",
+    "404 /art/book-tabula.png",
+    "404 /art/book-tabula.webp",
+    "404 /art/book-turba.jpg",
+    "404 /art/book-turba.png",
+    "404 /art/book-turba.webp",
+    "404 /art/dream-cellar.jpg",
+    "404 /art/dream-cellar.png",
+    "404 /art/dream-cellar.webp",
+    "404 /art/dream-doctor.jpg",
+    "404 /art/dream-doctor.png",
+    "404 /art/dream-doctor.webp",
+    "404 /art/dream-dog.jpg",
+    "404 /art/dream-dog.png",
+    "404 /art/dream-dog.webp",
+    "404 /art/dream-king.jpg",
+    "404 /art/dream-king.png",
+    "404 /art/dream-king.webp",
+    "404 /art/dream-sun.jpg",
+    "404 /art/dream-sun.png",
+    "404 /art/dream-sun.webp",
+    "404 /art/dream-well.jpg",
+    "404 /art/dream-well.png",
+    "404 /art/dream-well.webp",
+    "404 /art/res-essence.jpg",
+    "404 /art/res-essence.png",
+    "404 /art/res-essence.webp",
+    "404 /art/res-herbs.jpg",
+    "404 /art/res-herbs.png",
+    "404 /art/res-herbs.webp",
+    "404 /art/res-iron.jpg",
+    "404 /art/res-iron.png",
+    "404 /art/res-iron.webp",
+    "404 /art/res-lead.jpg",
+    "404 /art/res-lead.png",
+    "404 /art/res-lead.webp",
+    "404 /art/res-minerals.jpg",
+    "404 /art/res-minerals.png",
+    "404 /art/res-minerals.webp",
+    "404 /art/res-salts.jpg",
+    "404 /art/res-salts.png",
+    "404 /art/res-salts.webp",
+    "404 /art/res-tin.jpg",
+    "404 /art/res-tin.png",
+    "404 /art/res-tin.webp",
+    "404 /art/tool-athanor.jpg",
+    "404 /art/tool-athanor.png",
+    "404 /art/tool-athanor.webp",
+    "404 /art/tool-bellows.jpg",
+    "404 /art/tool-bellows.png",
+    "404 /art/tool-bellows.webp",
+    "404 /art/tool-crucible.jpg",
+    "404 /art/tool-crucible.png",
+    "404 /art/tool-crucible.webp",
+    "404 /art/tool-cucurbit.jpg",
+    "404 /art/tool-cucurbit.png",
+    "404 /art/tool-cucurbit.webp",
+    "404 /art/tool-glassware.jpg",
+    "404 /art/tool-glassware.png",
+    "404 /art/tool-glassware.webp",
+    "404 /art/tool-ironTools.jpg",
+    "404 /art/tool-ironTools.png",
+    "404 /art/tool-ironTools.webp",
+    "404 /art/tool-pick.jpg",
+    "404 /art/tool-pick.png",
+    "404 /art/tool-pick.webp",
+    "404 /art/tool-saltpan.jpg",
+    "404 /art/tool-saltpan.png",
+    "404 /art/tool-saltpan.webp",
+    "404 /art/tool-sickle.jpg",
+    "404 /art/tool-sickle.png",
+    "404 /art/tool-sickle.webp",
+    "404 /art/vessel-alembic.jpg",
+    "404 /art/vessel-alembic.png",
+    "404 /art/vessel-alembic.webp",
+    "404 /art/vessel-athanor.jpg",
+    "404 /art/vessel-athanor.png",
+    "404 /art/vessel-athanor.webp",
+    "404 /art/vessel-crucible.jpg",
+    "404 /art/vessel-crucible.png",
+    "404 /art/vessel-crucible.webp",
+    "404 /art/vessel-cucurbit.jpg",
+    "404 /art/vessel-cucurbit.png",
+    "404 /art/vessel-cucurbit.webp"
+  ],
+  "missingBaselineCount": 41
+}

@@ -1,0 +1,5 @@
+/tools/node_modules/
+/tools/*.png
+/tools/verify-stdout.txt
+/__pycache__/
+/.workbuddy/

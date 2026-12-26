@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>点铅成金 · 残局存档导入</title>
+<style>
+  body { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; background: #241c16; color: #f4ead0; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; }
+  h1 { color: #e2c27a; border-bottom: 2px double #b8862b; padding-bottom: 10px; }
+  code { background: #3a2e24; padding: 2px 6px; border-radius: 4px; color: #e2c27a; }
+  button { font-size: 16px; padding: 10px 20px; margin: 8px 8px 8px 0; border: 1px solid #b8862b; border-radius: 5px; background: #b8862b; color: #241c16; cursor: pointer; font-weight: bold; }
+  button.ghost { background: transparent; color: #e2c27a; }
+  .note { background: #3a2e24; border-left: 4px solid #b8862b; padding: 12px 16px; margin: 18px 0; }
+  #status { margin-top: 14px; font-weight: bold; color: #e2c27a; }
+</style>
+</head>
+<body>
+<h1>点铅成金 · 残局存档导入</h1>
+<p>本页离线可用：一键把全解锁残局存档写入 <code>leadToGold.save.v2</code>，并切换为简体中文。</p>
+<div class="note">
+  <b>安全说明：</b>只写入专用存档位 <code>leadToGold.save.v2</code>，不删除、不覆盖任何其他 localStorage 键。<br>
+  若你已有进度，请先在游戏「菜单 → 导出 / 导入存档」中导出备份；如需恢复，把备份文本粘回「导入」即可。
+</div>
+<script>
+var SAVE_KEY = 'leadToGold.save.v2';
+var LANG_KEY = 'leadToGold.lang';
+var SAVE_B64 = "eyJzYXZlVmVyc2lvbiI6MSwicmVzIjp7ImhlcmJzIjoxMjAwMDAsIm1pbmVyYWxzIjoxMjAwMDAsInNhbHRzIjoxMjAwMDAsImxlYWQiOjI1MDAwMDAsInRpbiI6NDgwMDAwLCJpcm9uIjoxOTAwMDAsImVzc2VuY2UiOjk2MDAwMDB9LCJtYWRlIjp7ImhlcmJzIjowLCJtaW5lcmFscyI6MCwic2FsdHMiOjAsImxlYWQiOjI1MDAwMDAsInRpbiI6NDgwMDAwLCJpcm9uIjoxOTAwMDAsImVzc2VuY2UiOjk2MDAwMDB9LCJnYXRoZXJlZCI6eyJoZXJicyI6MTIwMDAwLCJtaW5lcmFscyI6MTIwMDAwLCJzYWx0cyI6MTIwMDAwfSwidG9vbHMiOnsic2lja2xlIjoxNSwicGljayI6MTUsImJlbGxvd3MiOjEwLCJnbGFzc3dhcmUiOjUsImN1Y3VyYml0IjoxLCJzYWx0cGFuIjoxNSwiYXRoYW5vciI6MSwiaXJvblRvb2xzIjozLCJjcnVjaWJsZSI6MX0sImFwcHIiOnsiZ2F0aGVyZXIiOjE1LCJkaWdnZXIiOjE1LCJzdG9rZXIiOjQsImJvaWxlciI6MTV9LCJib29rcyI6eyJsaWJlckpvdmlzIjp0cnVlLCJsZW5zIjp0cnVlLCJhc3Ryb2xhYmUiOnRydWUsInRhYnVsYSI6dHJ1ZSwibGliZXJNYXJ0aXMiOnRydWUsInJvc2FyaXVtIjp0cnVlLCJ0dXJiYSI6dHJ1ZSwib3B1c05pZ3J1bSI6dHJ1ZX0sInZlc3NlbHMiOlt7InJlY2lwZSI6ImxlYWQiLCJjdXIiOiJsZWFkIiwicnVubmluZyI6dHJ1ZSwidCI6MC42LCJuIjo2LCJwdXNoIjpmYWxzZSwiaGVhdCI6MCwiY29vbCI6MH0seyJyZWNpcGUiOiJ0aW4iLCJjdXIiOiJ0aW4iLCJydW5uaW5nIjp0cnVlLCJ0IjoxLjQsIm4iOjYsInB1c2giOnRydWUsImhlYXQiOjAuNDUsImNvb2wiOjB9LHsicmVjaXBlIjoiaXJvbiIsImN1ciI6Imlyb24iLCJydW5uaW5nIjpmYWxzZSwidCI6MCwibiI6MCwicHVzaCI6ZmFsc2UsImhlYXQiOjAsImNvb2wiOjB9LHsicmVjaXBlIjoidGluIiwiY3VyIjoidGluIiwicnVubmluZyI6dHJ1ZSwidCI6Mi4xLCJuIjo2LCJwdXNoIjpmYWxzZSwiaGVhdCI6MCwiY29vbCI6MH1dLCJnb2FsIjoyNSwiY2xvY2siOjQyLCJwbGF5VGltZSI6NzIwMCwiY2xpY2tzIjo0MTIsIndvbiI6dHJ1ZSwid29uQXQiOjU0MjEsImxhc3RTYXZlZCI6MTc5ODI3NjU0NjkxOCwiam91cm5hbCI6WyJUaGUgZnVybmFjZSBpcyBjb2xkLiBUaGUgc2hlbGYgaXMgZW1wdHkuIEJlZ2luLiIsIlRoZSBjYWx4IHR1cm5zIGJsYWNrIGFuZCBoZWF2eS4gU2F0dXJu4oCZcyBtZXRhbDogeW91ciBmaXJzdCBsZWFkLiIsIlRoZSB0b3dlciBmdXJuYWNlIGlzIGJ1aWx0LiBJdHMgZmlyZSBuZXZlciBzbGVlcHMuIl0sInNldHRpbmdzIjp7InNvdW5kIjp0cnVlLCJtdXNpYyI6InNvZnQiLCJub3RhdGlvbiI6InNob3J0In0sInNwYXJrVGltZXIiOjI1LCJzcGFyayI6OCwic3BhcmtYIjowLjYyLCJzcGFya1kiOjAuMzQsImZlcnZvciI6MjIsInNwYXJrc0NhdWdodCI6NCwic3RhdHMiOnsiZmlyZXMiOjI2MCwiYm9vc3RlZCI6NDAsInNwYXJrcyI6MTIsInB1c2hlZCI6MTYwLCJjcmFja3MiOjIsImRyZWFtcyI6NX0sImRpc2NvdmVyaWVzIjp7ImhlcmJzIjp0cnVlLCJzdG9uZSI6dHJ1ZSwiaGFuZHMiOnRydWUsImZpcmVzIjp0cnVlLCJzdGFycyI6dHJ1ZSwid2lzcCI6dHJ1ZSwiY3Jvd2QiOnRydWUsInN0b2tlcnMiOnRydWUsImdsYXNzIjp0cnVlLCJibGFzdCI6dHJ1ZSwiY3JhY2tlZCI6dHJ1ZSwiZHJlYW1lciI6dHJ1ZSwibGVhZDUwMCI6dHJ1ZSwidGluMTAwIjp0cnVlLCJpcm9uNTAiOnRydWV9LCJkcmVhbXMiOlt7ImlkIjoiZG9nIiwiciI6MH0seyJpZCI6ImNlbGxhciIsInIiOjF9LHsiaWQiOiJraW5nIiwiciI6MH0seyJpZCI6IndlbGwiLCJyIjoxfSx7ImlkIjoic3VuIiwiciI6MH1dLCJkcmVhbSI6ImRvZyIsImRyZWFtVGltZXIiOjEwLCJtZXRhIjp7InNhbHQiOjUsInRvdGFsU2FsdCI6NSwicmViaXJ0aHMiOjUsIndpbnMiOjEsImJlc3RXaW4iOjU0MjF9fQ==";
+function install() {
+  try {
+    var backup = localStorage.getItem(SAVE_KEY);
+    if (backup && !localStorage.getItem('leadToGold.backupBeforeEndgame')) {
+      localStorage.setItem('leadToGold.backupBeforeEndgame', backup);
+    }
+    localStorage.setItem(SAVE_KEY, SAVE_B64 ? decodeURIComponent(escape(atob(SAVE_B64.trim()))) : '{}');
+    localStorage.setItem(LANG_KEY, 'zh');
+    document.getElementById('status').textContent = '导入成功！已写入残局存档并设为简体中文。';
+    document.getElementById('go').style.display = 'inline-block';
+  } catch (e) {
+    document.getElementById('status').textContent = '导入失败：' + e.message + '（请通过本地 HTTP 服务打开，或允许本页使用 localStorage）';
+  }
+}
+</script>
+<button onclick="install()">写入残局存档</button>
+<button id="go" class="ghost" style="display:none" onclick="location.href='../index.html'">进入游戏 →</button>
+<p id="status"></p>
+<p style="font-size:13px;color:#dcc896">存档内容：全部 25 项目标、8 本古籍、9 种器具、4 类学徒、4 座器皿、15 项发现、5 个梦境解读、行星时与炽热增益、可煅烧重生。进入游戏后可在「菜单 → Language / 语言」切回英文对照原文。</p>
+</body>
+</html>

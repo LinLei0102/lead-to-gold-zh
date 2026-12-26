@@ -1,0 +1,174 @@
+{
+  "saveVersion": 1,
+  "res": {
+    "herbs": 120000,
+    "minerals": 120000,
+    "salts": 120000,
+    "lead": 2500000,
+    "tin": 480000,
+    "iron": 190000,
+    "essence": 9600000
+  },
+  "made": {
+    "herbs": 0,
+    "minerals": 0,
+    "salts": 0,
+    "lead": 2500000,
+    "tin": 480000,
+    "iron": 190000,
+    "essence": 9600000
+  },
+  "gathered": {
+    "herbs": 120000,
+    "minerals": 120000,
+    "salts": 120000
+  },
+  "tools": {
+    "sickle": 15,
+    "pick": 15,
+    "bellows": 10,
+    "glassware": 5,
+    "cucurbit": 1,
+    "saltpan": 15,
+    "athanor": 1,
+    "ironTools": 3,
+    "crucible": 1
+  },
+  "appr": {
+    "gatherer": 15,
+    "digger": 15,
+    "stoker": 4,
+    "boiler": 15
+  },
+  "books": {
+    "liberJovis": true,
+    "lens": true,
+    "astrolabe": true,
+    "tabula": true,
+    "liberMartis": true,
+    "rosarium": true,
+    "turba": true,
+    "opusNigrum": true
+  },
+  "vessels": [
+    {
+      "recipe": "lead",
+      "cur": "lead",
+      "running": true,
+      "t": 0.6,
+      "n": 6,
+      "push": false,
+      "heat": 0,
+      "cool": 0
+    },
+    {
+      "recipe": "tin",
+      "cur": "tin",
+      "running": true,
+      "t": 1.4,
+      "n": 6,
+      "push": true,
+      "heat": 0.45,
+      "cool": 0
+    },
+    {
+      "recipe": "iron",
+      "cur": "iron",
+      "running": false,
+      "t": 0,
+      "n": 0,
+      "push": false,
+      "heat": 0,
+      "cool": 0
+    },
+    {
+      "recipe": "tin",
+      "cur": "tin",
+      "running": true,
+      "t": 2.1,
+      "n": 6,
+      "push": false,
+      "heat": 0,
+      "cool": 0
+    }
+  ],
+  "goal": 25,
+  "clock": 42,
+  "playTime": 7200,
+  "clicks": 412,
+  "won": true,
+  "wonAt": 5421,
+  "lastSaved": 1798276546918,
+  "journal": [
+    "The furnace is cold. The shelf is empty. Begin.",
+    "The calx turns black and heavy. Saturn’s metal: your first lead.",
+    "The tower furnace is built. Its fire never sleeps."
+  ],
+  "settings": {
+    "sound": true,
+    "music": "soft",
+    "notation": "short"
+  },
+  "sparkTimer": 25,
+  "spark": 8,
+  "sparkX": 0.62,
+  "sparkY": 0.34,
+  "fervor": 22,
+  "sparksCaught": 4,
+  "stats": {
+    "fires": 260,
+    "boosted": 40,
+    "sparks": 12,
+    "pushed": 160,
+    "cracks": 2,
+    "dreams": 5
+  },
+  "discoveries": {
+    "herbs": true,
+    "stone": true,
+    "hands": true,
+    "fires": true,
+    "stars": true,
+    "wisp": true,
+    "crowd": true,
+    "stokers": true,
+    "glass": true,
+    "blast": true,
+    "cracked": true,
+    "dreamer": true,
+    "lead500": true,
+    "tin100": true,
+    "iron50": true
+  },
+  "dreams": [
+    {
+      "id": "dog",
+      "r": 0
+    },
+    {
+      "id": "cellar",
+      "r": 1
+    },
+    {
+      "id": "king",
+      "r": 0
+    },
+    {
+      "id": "well",
+      "r": 1
+    },
+    {
+      "id": "sun",
+      "r": 0
+    }
+  ],
+  "dream": "dog",
+  "dreamTimer": 10,
+  "meta": {
+    "salt": 5,
+    "totalSalt": 5,
+    "rebirths": 5,
+    "wins": 1,
+    "bestWin": 5421
+  }
+}
